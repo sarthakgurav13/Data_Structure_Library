@@ -13,11 +13,11 @@ The repository is organized into two independent areas:
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-## Repository contents
+## Repository Contents
 
 | Concept | Implementations | Documentation |
 |---|---|---|
-| Linked List | C, C++, Java — SLL, DLL, SCL, DCL | [Linked List documentation](Documentation/Linked-List/README.md) |
+| Linked List | C, C++, Java — SLL, DLL, SCL, DCL | [Linked List Documentation](Documentation/Linked-List/README.md) |
 | Stack | Planned | Planned |
 | Queue | Planned | Planned |
 | Tree | Planned | Planned |
@@ -25,13 +25,13 @@ The repository is organized into two independent areas:
 | Searching | Planned | Planned |
 | Sorting | Planned | Planned |
 
-## Quick navigation
+## Quick Navigation
 
-- [Implementation source folders](Implementations/)
-- [Documentation index](Documentation/INDEX.md)
-- [Concept documentation template](Documentation/_templates/CONCEPT_TEMPLATE.md)
+- [Implementation Source Folders](Implementations/)
+- [Documentation Index](Documentation/INDEX.md)
+- [Concept Documentation Template](Documentation/_templates/CONCEPT_TEMPLATE.md)
 
-## Linked List implementations
+## Linked List Implementations
 
 | Language | Singly (SLL) | Doubly (DLL) | Singly Circular (SCL) | Doubly Circular (DCL) |
 |---|---|---|---|---|
@@ -39,11 +39,9 @@ The repository is organized into two independent areas:
 | C++ | [SLL](Implementations/Linked-List/C++/SLL/) | [DLL](Implementations/Linked-List/C++/DLL/) | [SCL](Implementations/Linked-List/C++/SCL/) | [DCL](Implementations/Linked-List/C++/DCL/) |
 | Java | [SLL](Implementations/Linked-List/Java/SLL/) | [DLL](Implementations/Linked-List/Java/DLL/) | [SCL](Implementations/Linked-List/Java/SCL/) | [DCL](Implementations/Linked-List/Java/DCL/) |
 
-> Source files are added separately. This starter structure does not replace or modify your original implementations.
-
 ## Documentation
 
-Each concept should have its own documentation folder containing:
+Each concept has its own documentation folder containing:
 
 1. Introduction and terminology
 2. Types and variations
@@ -53,20 +51,20 @@ Each concept should have its own documentation folder containing:
 6. Memory-management considerations
 7. Applications and implementation links
 
-See [Documentation/INDEX.md](Documentation/INDEX.md).
+See the [Documentation Index](Documentation/INDEX.md).
 
-## Project status
+## Project Status
 
 This repository is designed to grow incrementally. New concepts can be added under `Implementations/` and documented independently under `Documentation/`.
 
-## Contributing / adding a new concept
+## Adding a New Concept
 
 1. Create a folder under `Implementations/<Concept>/`.
 2. Add language-specific folders and implementation variants.
 3. Create a matching folder under `Documentation/<Concept>/`.
-4. Follow the [concept documentation template](Documentation/_templates/CONCEPT_TEMPLATE.md).
+4. Follow the [Concept Documentation Template](Documentation/_templates/CONCEPT_TEMPLATE.md).
 5. Update the root README and `Documentation/INDEX.md`.
 
 ## License
 
-A license has not yet been selected. Add a `LICENSE` file once you decide how others may use, modify, and distribute this project.
+See the [LICENSE](LICENSE) file for licensing terms.
